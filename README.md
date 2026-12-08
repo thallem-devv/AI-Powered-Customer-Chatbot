@@ -245,7 +245,7 @@ This is an example structure. Adapt it to your actual project files.
 
 ## 👨‍💻 Author
 
-**Name:** [Your Name]
+**Name:** [THALLEM PRANEETH REDDY]
 
 
 **LinkedIn:** [https://www.linkedin.com/in/thallem-praneeth-reddy-782475230/]
